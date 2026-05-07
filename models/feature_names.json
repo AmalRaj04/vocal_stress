@@ -1,0 +1,21 @@
+[
+  "min_freq",
+  "bandwidth",
+  "mean_call_duration",
+  "mean_inter_call_interval",
+  "spectral_centroid_mean",
+  "spectral_centroid_std",
+  "mfcc_1",
+  "mfcc_2",
+  "mfcc_3",
+  "mfcc_4",
+  "mfcc_5",
+  "mfcc_6",
+  "mfcc_7",
+  "mfcc_8",
+  "mfcc_9",
+  "mfcc_10",
+  "mfcc_11",
+  "mfcc_12",
+  "mfcc_13"
+]
